@@ -1,0 +1,1 @@
+public class Probe { public static void main(String[] a) { System.out.println("sun.stdout=" + System.getProperty("sun.stdout.encoding") + " sun.stderr=" + System.getProperty("sun.stderr.encoding") + " native=" + System.getProperty("native.encoding") + " file=" + System.getProperty("file.encoding")); } }

@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring-integration-moto
+  main:
+    banner-mode: off
+
+logging:
+  charset:
+    # Кодировка консоли: её определяет ConsoleEncoding и публикует в системном
+    # свойстве moto.console.charset (UTF-8, если консоль не Windows).
+    console: ${moto.console.charset:UTF-8}
+  pattern:
+    console: "%d{HH:mm:ss.SSS} %-5level %-40.40logger{40} : %msg%n"
+  level:
+    root: INFO
+    org.springframework.integration: INFO
+    ru.otus.spring.moto: INFO
